@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Profile</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+    text-align:center;
+}
+
+.container{
+    padding:40px 20px;
+}
+
+.card{
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    padding:25px;
+    max-width:350px;
+    margin:auto;
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+img{
+    width:120px;
+    border-radius:50%;
+    margin-bottom:15px;
+}
+
+h1{
+    margin:10px 0;
+}
+
+p{
+    opacity:0.9;
+}
+
+button{
+    margin-top:15px;
+    padding:12px 20px;
+    border:none;
+    border-radius:10px;
+    background:#00ffd5;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="card">
+
+    <img src="https://i.imgur.com/hJLs60Z.jpeg"
+    width:"150">
+
+    <h1>travel abdul hakim binjai </h1>
+    <p>travel antar kota nyaman & terpercaya </p>
+    <p>📍kota binjai - medan  </p>
+
+    <button onclick="wa()">Hubungi WhatsApp</button>
+
+  </div>
+</div>
+
+<script>
+function wa(){
+    window.open("https://wa.me/6281376878196","_blank");
+}
+</script>
+
+</body>
+</html>
